@@ -73,6 +73,21 @@ THE BEST CONCEPT SELECTED IS CONCEPT 2.
 | |PRECISION|5|DUE TO WEIGHT SENSOR RFID COORDINATION, THE ACCOUNTING OF DRILL BITS IS VERY PRECISE.|
 | |COST|-8| COMPONENTS USED ARE EXPENSIVE|
 
+## Sub-System Identification
+1.Disc handling unit
+2.launching unit
+3.Interface Unit
+4.Chassis
 
-
+## Establishing Means-Morphological chart
+|SI.no|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
+|----|----|----|---|---|
+|1.|indication|ultrasonic sensor|IR sensor|photoelectric sensor|PIR sensor|
+|2.|machine switch|small Rocker|toggle SPDT|limit switch|push lock switch|
+|3.|launcher|rotating arm without track|rotating arm with track|straight belt launcher|Rotating fly wheel launcher|
+|4.|process completion|buzzer|LCD screen display|LED indicators|speaker|
+|5.|Disc Holders|Mechanical arm|edge clamping|gripper belt|robotic arm|
+|6.|Aim(elevation)|hydraulics|screw mechanism|helical gear drives| |
+|7.|speed control|potentiometer|PWM motor using arduino| | |
+|8.|loading and storage system|hopper and pusher|using servo motor|helical screw mechanism|
 
