@@ -7,24 +7,19 @@
 |3.|accessing drill bits|updating amount of drill bits|indication when all bits are not present|
 
 ## MORPHOLOGICAL CHART
-|SI.NO|INPUT|DISPENSING INPUT|STORAGE|
-|----|----|----|----|
-|1.|Scanning student information|1.Movement of drill bits|1.Record of student information|
-|a|barcode reader|30 rpm motor| |
-|b|IR sensor|60 rpm motor|
-|c|RFID sensor|stepper motor| |
-|2.|Availibility of drill bits|2.Dispensing channel mechanism|2.Access to student information|
-|a|weight sensor|pop-up mechanism|digitally|
-|b|IR sesnor|slide mechanism|through manual input|
-|c|touch screen|drop mechanism| |
-|3.|Storage of drill bits|3.Closing mechanism| |
-|a|chain belt|drop and shut mechanism| |
-|b|stand|slide and stop mechanism| |
-|c|conveyor belt|pop and stop mechanism| |
-|4.|Accessing drill bits|4.Updating amount of drill bits|4.Indication that all drill bits are present|
-|a|Through cubical container| |beeping alarm|
-|b|pop-up mechanism| |beeping lights|
-|c|drill bit rock/stand| |digital record|
+
+|SI.NO|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|
+|----|----|----|---|---|
+|1.|Scanning student information|Barcode Reader|IR sensor|RFID sensor|
+|2.|Availibility of drill bits|Weight Sensor|IR sesnor|Open display.|
+|3.|Storage of drill bits|Chain Belt|Stand|Conveyor Belt|
+|4.|Accessing drill bits|Through cubical container|Pop-up mechanism|Drill bit rock/stand|
+|5.|Movement of drill bits|30 rpm motor|60 rpm motor|stepper motor| 
+|6.|Dispensing channel |Pop-up mechanism|Slide mechanism|Drop mechanism|
+|7.|Closing mechanism|Drop and shut mechanism|Slide and stop mechanism|Pop and stop mechanism| 
+|8.|Indication that all drill bits are present|Beeping alarm|Beeping lights|Digital record|
+|9.|Record of student information||||
+|10.|Access to student information||||
 
 ## CONCEPT SELECTION
 
@@ -73,21 +68,5 @@ THE BEST CONCEPT SELECTED IS CONCEPT 2.
 | |PRECISION|5|DUE TO WEIGHT SENSOR RFID COORDINATION, THE ACCOUNTING OF DRILL BITS IS VERY PRECISE.|
 | |COST|-8| COMPONENTS USED ARE EXPENSIVE|
 
-## Sub-System Identification
-1.Disc handling unit
-2.launching unit
-3.Interface Unit
-4.Chassis
 
-## Establishing Means-Morphological chart
-|SI.no|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
-|----|----|----|---|---|---|
-|1.|indication|ultrasonic sensor|IR sensor|photoelectric sensor|PIR sensor|
-|2.|machine switch|small Rocker|toggle SPDT|limit switch|push lock switch|
-|3.|launcher|rotating arm without track|rotating arm with track|straight belt launcher|Rotating fly wheel launcher|
-|4.|process completion|buzzer|LCD screen display|LED indicators|speaker|
-|5.|Disc Holders|Mechanical arm|edge clamping|gripper belt|robotic arm|
-|6.|Aim(elevation)|hydraulics|screw mechanism|helical gear drives| |
-|7.|speed control|potentiometer|PWM motor using arduino| | |
-|8.|loading and storage system|hopper and pusher|using servo motor|helical screw mechanism|
 
