@@ -81,7 +81,7 @@ THE BEST CONCEPT SELECTED IS CONCEPT 2.
 
 ## Establishing Means-Morphological chart
 |SI.no|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
-|----|----|----|---|---|
+|----|----|----|---|---|---|
 |1.|indication|ultrasonic sensor|IR sensor|photoelectric sensor|PIR sensor|
 |2.|machine switch|small Rocker|toggle SPDT|limit switch|push lock switch|
 |3.|launcher|rotating arm without track|rotating arm with track|straight belt launcher|Rotating fly wheel launcher|
